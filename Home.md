@@ -1,4 +1,5 @@
 Welcome to the Pet-Finder wiki!
+
 Screen Sketches
 
 Alex Blomquist, Bailey Gorlewski, Ian Johnson, 
